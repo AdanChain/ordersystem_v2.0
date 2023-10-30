@@ -22,7 +22,7 @@ defineProps({
         <OrdersCard>
             <section class="bg-white text-gray-900 rounded">
                 <!--Orders-->
-                <OrderList :orders="orders" :title="info['subtitle'] ?? `Orders`" />
+                <OrderList :orders="orders" :title="info['subtitle'] ?? `Orders`" :is-admin="true" />
             </section>
         </OrdersCard>
     </BaseLayout>

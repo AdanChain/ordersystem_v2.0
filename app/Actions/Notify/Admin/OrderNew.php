@@ -15,7 +15,7 @@ class OrderNew
         $this->admin = view()->shared('admin');
     }
 
-    public function notify()
+    public function notify(): void
     {
 
         $notifyAdmin = [
